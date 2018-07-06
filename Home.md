@@ -1,11 +1,10 @@
 Welcome to the python974 wiki!
 
-  **En cours de construction.**
-
+# Des algorithmes en python
 ``
-# Flocon de Koch
+## Flocon de Koch
 
-## Exemple de récursivité
+### Exemple de récursivité
 
 ```Python
 from turtle import *
